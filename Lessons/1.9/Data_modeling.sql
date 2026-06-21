@@ -1,6 +1,7 @@
 SELECT
     job_id,
     job_title,
+    job_country,
     salary_year_avg,
     company_id
 FROM
