@@ -1,5 +1,7 @@
 # Exploratory Data Analysis With SQL: Job Market Analysis
 
+![](../images/1_1_Project1_EDA.png)
+
 This SQL project analyzes the relationship between technical skills, market demand, and compensation to identify which skills offer the strongest return for engineers and data professionals. Using job posting data on median salary and posting volume, I engineered a composite scoring model to surface where the market rewards scarcity versus where it rewards breadth.
 
 ## Executive summary
